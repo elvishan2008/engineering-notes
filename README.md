@@ -31,3 +31,4 @@
 | 5 | [인증 우회 경로 점검과 보완 절차](cases/05-unauth-endpoint-audit.md) | 보안, 실측 검증 |
 | 6 | [구조 부채를 꾸준히 줄이는 운영 규칙](cases/06-tech-debt-operating-rules.md) | 래칫, 동등성 테스트 |
 | 7 | [AI 에이전트 기반 개발 자동화](cases/07-ai-dev-automation.md) | Claude Code, CI |
+| 8 | [품질 래칫: 나빠지지 않게 막고, 좋아지면 기준선을 내린다](cases/08-quality-ratchet.md) | 아키텍처 테스트, 코드 품질 지표 |
