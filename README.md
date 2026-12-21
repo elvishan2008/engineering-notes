@@ -35,3 +35,4 @@
 | 9 | [외부 시스템과의 DB 결합을 포트로 바꾸기](cases/09-external-system-port.md) | 포트/어댑터, 동등성 검증 |
 | 10 | [골든 테스트로 거대 클래스 나누기](cases/10-golden-test-decomposition.md) | 골든 테스트, 리팩토링 |
 | 11 | [복제 화면 3벌 수렴](cases/11-clone-screen-convergence.md) | 중복 제거, 동등성 검증 |
+| 12 | [빌드·검증 시간 단축](cases/12-build-verify-time.md) | 캐시, 컴파일 데몬, 동등성 검증 |
